@@ -10,6 +10,7 @@ rsync                                                   \
 --exclude='data/ha/config/home-assistant.log*'          \
 --exclude='data/mqtt/log'                               \
 --exclude='data/z2m/app/data/log'                       \
+--exclude='data/pg'                                     \
                                                         \
 ./data                                                  \
 ${CURR}
