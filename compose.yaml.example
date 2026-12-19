@@ -1,6 +1,6 @@
 services:
   ha:
-    image: homeassistant/home-assistant:2025.11.3
+    image: homeassistant/home-assistant:2026.12.2
     restart: unless-stopped
     privileged: true
     ports:
@@ -57,7 +57,7 @@ services:
       - ./data/mqtt/log:/mosquitto/log
 
   z2m:
-    image: koenkk/zigbee2mqtt:2.6.3
+    image: koenkk/zigbee2mqtt:2.14.3
     restart: unless-stopped
     ports:
       - "8080:8080"
